@@ -1,3 +1,6 @@
+v1.0.13
+- Update
+
 v1.0.11
 - [문서/About] 자원 운석 광물 덩어리 수량 기본값, 설정 위치, MineablesCountRange 적용 방식 및 입력 제한을 한·영으로 상세화.
 
